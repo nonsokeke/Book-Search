@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Search</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Book Search</h1>
+      <p class="subtitle">Search books by title using the Open Library API.</p>
+    </header>
+
+    <div class="search-box">
+      <input
+        id="titleInput"
+        type="search"
+        placeholder="Type a book title (e.g., Dune, Clean Code, The Hobbit)..."
+        aria-label="Search books by title"
+        autocomplete="off"
+      />
+    </div>
+
+    <div id="status" class="status" role="status" aria-live="polite">
+      Start typing a title to search.
+    </div>
+
+    <main id="results" class="results-grid"></main>
+
+    <div class="actions">
+      <button id="loadMoreBtn" class="load-more" hidden>Show more results</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
