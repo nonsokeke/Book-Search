@@ -12,7 +12,7 @@ A lightweight web application that searches books by title using the free [Open 
 
 ![Book Search App Screenshot](https://github.com/nonsokeke/Book-Search/blob/main/screenshot.png)
 
-## Tools & AI Assistants Used
+## Tools
 
 - **Languages & Web Standards:** HTML5, CSS3, Vanilla JavaScript (`fetch`, `AbortController`, `setTimeout`)
 - **External APIs:** Open Library Search API (`openlibrary.org/search.json`) and Open Library Covers API (`covers.openlibrary.org`)
